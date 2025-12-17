@@ -16,7 +16,7 @@ export default function Home() {
         <Button onClick={() => setCount(count + 1)} size={'sm'} className="w-full cursor-pointer bg-white text-gray-900 border hover:text-white">Clicar</Button>
         <p>Contagem de cliques {count}</p>
         <div>
-          <Button onClick={handleCleanCount}>Limpar Contagens de Cliques</Button>
+          <Button onClick={handleCleanCount}>Limpar Contagens</Button>
         </div>
       </div>
     </div>
